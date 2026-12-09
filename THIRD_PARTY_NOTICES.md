@@ -1,6 +1,6 @@
 # Third-party components
 
-The MIT license above applies to the original code of this project. The
+The MIT license in LICENSE applies to the original code of this project. The
 following third-party components keep their own licenses:
 
 - lib/MySensors_patch/  - modified files from the MySensors library,
