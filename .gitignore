@@ -1,2 +1,9 @@
 .pio/
 .vscode/
+
+# Local tooling / generated
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+.claude/worktrees/
+compile_commands.json
+*.tsv
