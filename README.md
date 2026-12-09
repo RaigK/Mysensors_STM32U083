@@ -131,3 +131,7 @@ Designed for a single **Lithium Thionyl Chloride (Li-SOCl2)** cell (3.6V nominal
 ## License
 
 MySensors library: GPL v2. See [MySensors](https://www.mysensors.org/).
+
+## License
+
+MIT – see [LICENSE](LICENSE). Third-party parts keep their own licenses, see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
